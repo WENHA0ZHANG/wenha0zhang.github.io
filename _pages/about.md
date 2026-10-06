@@ -28,6 +28,8 @@ featured_images:
     title: "DCSC Spring/Summer Collection 2019"
     url: "/portfolio/portfolio-99/"
 news:
+  - date: "2026-09"
+    text: 'Study protocol <a href="https://doi.org/10.1186/s12889-026-29597-y">HEATS exposure: wearable and in-home monitoring of indoor environment, sleep, and activity in Singapore</a> published in BMC Public Health.'
   - date: "2026-08"
     text: 'Paper on <a href="https://doi.org/10.1016/j.buildenv.2026.115100">dynamic bedroom air-temperature control for sleep in real homes</a> published in Building and Environment.'
   - date: "2026-06"
