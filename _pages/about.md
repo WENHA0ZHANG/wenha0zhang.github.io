@@ -9,9 +9,9 @@ redirect_from:
   - /about.html
 show_news: true
 featured_images:
-  - image: "ptrader-cover.png"
-    title: "Poor Trader Dashboard"
-    url: "/portfolio/Poor%20Trader%20Dashboard%202026/"
+  - image: "kiwiboard-cover.png"
+    title: "kiwiboard"
+    url: "/portfolio/kiwiboard/"
   - image: "recsyslinkedin.png"
     title: "Recommender Systems for Thermal Comfort"
     url: "/portfolio/portfolio-95/"
@@ -28,6 +28,8 @@ featured_images:
     title: "DCSC Spring/Summer Collection 2019"
     url: "/portfolio/portfolio-99/"
 news:
+  - date: "2026-11"
+    text: 'Launched <a href="/portfolio/kiwiboard/">kiwiboard</a>, the next version of the Poor Trader Dashboard, live at <a href="https://poortrader.com/">poortrader.com</a>.'
   - date: "2026-09"
     text: 'Study protocol <a href="https://doi.org/10.1186/s12889-026-29597-y">HEATS exposure: wearable and in-home monitoring of indoor environment, sleep, and activity in Singapore</a> published in BMC Public Health.'
   - date: "2026-08"
@@ -39,7 +41,7 @@ news:
   - date: "2026-04"
     text: 'Paper <a href="https://www.researchgate.net/publication/403402484_Just-in-Time_Adaptive_Interventions_JITAI_to_Improve_Indoor_Air_Quality_in_Sleep_Environments_A_Pilot_Study">JITAI to Improve Indoor Air Quality in Sleep Environments</a> accepted by Indoor Air 2026.'
   - date: "2026-01"
-    text: 'Launched the <a href="https://poortrader.com/">Poor Trader Dashboard</a>.'
+    text: 'Launched the <a href="/portfolio/Poor%20Trader%20Dashboard%202026/">Poor Trader Dashboard</a>.'
   - date: "2025-08"
     text: 'Won Gold Medal & Most Efficient AI Algorithm Award at <a href="https://www.globalaichallenge.com/en/competition/">Global AI Challenge 2025</a>.'
   - date: "2024-12"

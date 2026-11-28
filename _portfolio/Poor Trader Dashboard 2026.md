@@ -4,7 +4,9 @@ excerpt: "<img src='/images/poor-trader-small.png'>"
 collection: portfolio
 ---
 
-A free, no-login decision-support dashboard for timing market risk and opportunity. It exists because the poor author cannot afford paid data feeds — so it scrapes free public indicators and stitches them into one panel that highlights when US equities look closer to a buy / bottom setup or a sell / top setup, while leaving the final call to the reader. Try the live webpage at [poortrader.com](https://poortrader.com/). Source on GitHub: [WENHA0ZHANG/poor-trader-dashboard](https://github.com/WENHA0ZHANG/poor-trader-dashboard).
+A free, no-login decision-support dashboard for timing market risk and opportunity. It exists because the poor author cannot afford paid data feeds — so it scrapes free public indicators and stitches them into one panel that highlights when US equities look closer to a buy / bottom setup or a sell / top setup, while leaving the final call to the reader. Source on GitHub: [WENHA0ZHANG/poor-trader-dashboard-backup](https://github.com/WENHA0ZHANG/poor-trader-dashboard-backup).
+
+> Poor Trader Dashboard has since grown into **[kiwiboard](/portfolio/kiwiboard/)**, which now runs at [poortrader.com](https://poortrader.com/). This page documents the original version; its last code is kept as it was in [poor-trader-dashboard-backup](https://github.com/WENHA0ZHANG/poor-trader-dashboard-backup).
 
 The dashboard is laid out across four numbered pages.
 
