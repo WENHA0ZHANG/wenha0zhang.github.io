@@ -657,3 +657,90 @@ a.btn,
   animation: intro 0.3s both;
   animation-delay: 0.35s;
 }
+
+
+/* ==========================================================================
+   Publications — collapsible abstracts
+   Markup: _includes/archive-single.html (only on pages that set
+   `abstract_lines` in their front matter, i.e. _pages/publications.md)
+   Behaviour: assets/js/abstract-toggle.js
+   ========================================================================== */
+
+.archive__item-abstract {
+  /* same spacing the abstract paragraph had before it was wrapped */
+  margin: 1em 0 1.3em;
+
+  > p {
+    margin: 0;
+  }
+
+  /* added by the script, and only when the abstract is longer than --abstract-lines */
+  &.is-collapsed > p {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: var(--abstract-lines, 4);
+    overflow: hidden;
+  }
+}
+
+.archive__item-abstract-toggle {
+  display: block;
+  margin: 0.3em 0 0;
+  padding: 0.35em 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  color: $link-color-hover;
+  font-family: $sans-serif;
+  font-size: 0.75em;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  line-height: 1.4;
+  text-transform: uppercase;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+
+  /* chevron: points down while collapsed, up while expanded */
+  &::after {
+    content: "";
+    display: inline-block;
+    width: 0.4em;
+    height: 0.4em;
+    margin-left: 0.6em;
+    border-right: 1.5px solid currentColor;
+    border-bottom: 1.5px solid currentColor;
+    vertical-align: 0.3em;
+    transform: rotate(45deg);
+  }
+
+  &[aria-expanded="true"]::after {
+    vertical-align: 0;
+    transform: rotate(-135deg);
+  }
+
+  &:hover {
+    color: $text-color;
+  }
+
+  &:focus-visible {
+    outline: 1px solid currentColor;
+    outline-offset: 3px;
+  }
+
+  &[hidden] {
+    display: none;
+  }
+}
+
+@media print {
+  .archive__item-abstract.is-collapsed > p {
+    display: block;
+    overflow: visible;
+    -webkit-line-clamp: none;
+  }
+
+  .archive__item-abstract-toggle {
+    display: none;
+  }
+}

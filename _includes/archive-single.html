@@ -46,7 +46,10 @@
          <p class="archive__item-meta"><time datetime="{{ post.date | default: "1900-01-01" | date_to_xmlschema }}">{{ post.date | default: "1900-01-01" | date: "%B %d, %Y" }}</time></p>
         {% endif %}
 
-    {% if post.excerpt and site.read_more != 'enabled' %}
+    {% if post.excerpt and page.abstract_lines %}
+    {% comment %}Collapsible abstract, only on pages that set `abstract_lines` (see _pages/publications.md and assets/js/abstract-toggle.js){% endcomment %}
+    <div class="archive__item-abstract" itemprop="description" style="--abstract-lines: {{ page.abstract_lines }}">{{ post.excerpt | markdownify }}</div>
+    {% elsif post.excerpt and site.read_more != 'enabled' %}
     <p class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify }}</p>
     {% elsif post.excerpt and site.read_more == 'enabled' %}
     <p class="archive__item-excerpt" itemprop="description">{{ post.excerpt | markdownify | remove: '<p>' | remove: '</p>' }}<a href="{{ base_path }}{{ post.url }}" rel="permalink"> Read more</a></p>

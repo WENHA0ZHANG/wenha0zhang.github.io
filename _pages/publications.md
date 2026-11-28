@@ -3,6 +3,7 @@ layout: archive
 title: "Publications"
 permalink: /publications/
 author_profile: true
+abstract_lines: 4  # abstracts longer than this many lines are collapsed with a "Show more" button; delete this line to turn it off
 ---
 
 {% if site.author.googlescholar %}
