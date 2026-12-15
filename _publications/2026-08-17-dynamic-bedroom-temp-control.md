@@ -11,6 +11,6 @@ citation: 'Zhang, W., Chong, A., Zhang, H., Schiavon, S., & Miller, C. (2026). F
 
 **Keywords:** Thermal comfort; Occupant-centric; HVAC control; Sleep environment; Wearable sensors; Sleep quality
 
-**Full text available at:** [ScienceDirect](https://www.sciencedirect.com/science/article/pii/S0360132326009030?via%3Dihub)
+**Full text available at:** [SSRN (Preprint)](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7729270); [ScienceDirect](https://www.sciencedirect.com/science/article/pii/S0360132326009030?via%3Dihub)
 
 **Code and dataset available at:** [GitHub](https://github.com/WENHA0ZHANG/field-based-dynamic-ac-control)
